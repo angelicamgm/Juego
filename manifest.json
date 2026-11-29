@@ -1,0 +1,11 @@
+{
+ "name":"Juguemos con Rosalba",
+ "short_name":"Rosalba",
+ "description":"Juegos familiares, de atención y música para Rosalba",
+ "start_url":"./index.html",
+ "display":"standalone",
+ "background_color":"#fff8f2",
+ "theme_color":"#f6e8df",
+ "orientation":"portrait",
+ "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
